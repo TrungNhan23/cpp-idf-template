@@ -1,0 +1,60 @@
+# ======================
+# ESP-IDF / CMake / Ninja
+# ======================
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Ninja build
+*.ninja
+*.ninja_deps
+*.ninja_log
+.ninja_deps
+.ninja_log
+
+# ======================
+# ESP-IDF configs
+# ======================
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults
+sdkconfig.ci
+sdkconfig.lock
+
+# Partition tables generated
+partitions*.bin
+*.csv
+
+# Flash images
+*.bin
+*.elf
+*.map
+
+# ======================
+# Python / VSCode
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+*.log
+
+# Virtual env
+.venv/
+.env/
+env/
+venv/
+
+# VSCode
+.vscode/
+.idea/
+
+# ======================
+# Other
+# ======================
+.DS_Store
+Thumbs.db
